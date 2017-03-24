@@ -38,19 +38,19 @@ Routing
 Hosting  
         &nbsp;&nbsp;&nbsp;&nbsp; The application itself is hosted on AWS using elastic beanstalk. The process for hosting the application was pretty straight forward. We started off installing the elastic beanstalk cli on our machines. From there, inside of our project directory, we initialized an elastic beanstalk application using the command   
 
- ```eb init```  
+&nbsp;&nbsp;&nbsp;&nbsp;  ```eb init```  
 
 Once elastic beanstalk was initialized, it was time to create a new environment. Running the command     
 
-```eb create```  
+&nbsp;&nbsp;&nbsp;&nbsp; ```eb create```  
 
 creates that new environment. Part of this step is specifying your application name and the domain the application would run on.  At this point, all of the code that we committed to github would be served to domainname.elasticbeanstalk.com. Every time we change the code, it must simply be pushed to our branch on github and then running the command “eb deploy” updates our website. We bought a domain name through namecheap that we wanted our application to point to so we used AWS route 53 to achieve that. On the namecheap side, we configured the CNAME to point to our elastic beanstalk address and our URL to redirect to the domain name we bought. On the AWS side, we created a new hosted zone with our elastic beanstalk domain. Now our application can be found at our specified domain. Our application is currently comprised of static pages. When using Flask, there needs to be a specified static folder apart from the templates. The javascript files, css files, and images should all live in the static folder. The only files that should be in the templates folder are the html files. A little bit of configuration also has to take place for these files to all sync up. In the main directory, a   
 
-```.ebextensions```
+&nbsp;&nbsp;&nbsp;&nbsp; ```.ebextensions```
 
  folder needs to be created. Within that folder, the file   
  
-```python.config```
+&nbsp;&nbsp;&nbsp;&nbsp; ```python.config```
  
 needs to be created. This configuration file is responsible for telling AWS that there is a python application that contains static files. 
 
@@ -58,11 +58,31 @@ Templates
 	&nbsp;&nbsp;&nbsp;&nbsp; All of our templates are html files. Currently, we have populated the files with data ourselves. Therefore, we have one html file for every page. In another phase, we plan on implementing one template for every model that data can be fed into. 
 
 Models  
-	&nbsp;&nbsp;&nbsp;&nbsp; The models for our project are spelled out in “app/models.py”. This file serves as a template for what each model should contain. For example, each instance of the house model has the attributes id, name, region, words, current lord, heir, and overlord. This way our database knows how each of the models should be formatted. Currently, our database in empty, but in an upcoming phase we will be populating the database with data, in which case our models.py will come in handy. 
+	&nbsp;&nbsp;&nbsp;&nbsp; The models for our project are spelled out in   
+
+```app/models.py```
+
+ This file serves as a template for what each model should contain. For example, each instance of the house model has the attributes id, name, region, words, current lord, heir, and overlord. This way our database knows how each of the models should be formatted. Currently, our database in empty, but in an upcoming phase we will be populating the database with data, in which case our models.py will come in handy. 
 	
 Running our Application Locally  
-	&nbsp;&nbsp;&nbsp;&nbsp; These are the steps you should take if you want to run our application locally on your machine. First 
+	&nbsp;&nbsp;&nbsp;&nbsp; These are the steps you should take if you want to run our application locally on your machine.   
 
+ &nbsp;&nbsp;&nbsp;&nbsp; 1) Clone our git repo   
+
+&nbsp;&nbsp;&nbsp;&nbsp; ```git clone https://github.com/ayeryn/cs373-idb.git```
+
+&nbsp;&nbsp;&nbsp;&nbsp; 2) Start the virtualenv
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ```source venv/bin/activate```
+ 
+ &nbsp;&nbsp;&nbsp;&nbsp; 3) Install the requirements   
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ```pip install -r requirements.txt```
+
+  
+&nbsp;&nbsp;&nbsp;&nbsp; 4) Run the application    
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ```python application.py```
 
 API:  
         &nbsp;&nbsp;&nbsp;&nbsp; Our API supports GET requests for listing all episodes, houses, and characters. It also supports GET requests for a specific episode, house, or character by id. At this point in the development process, we have no intention of supporting POST, UPDATE, or DELETE.
