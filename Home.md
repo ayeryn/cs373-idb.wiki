@@ -49,7 +49,9 @@ creates that new environment. Part of this step is specifying your application n
 ```.ebextensions```
 
  folder needs to be created. Within that folder, the file   
-python.config 
+ 
+```python.config```
+ 
 needs to be created. This configuration file is responsible for telling AWS that there is a python application that contains static files. 
 
 Templates  
