@@ -53,7 +53,7 @@ Frontend, page content and styling
 
 **Favorite Character**
 
-Daenerys Targaryen. Danny is my favorite character because she always tries to do what's good for the people she has power over. This can be seen through her conquest of slaver's bay. She conquers Astapor, Yunkai, and Meereen with the intention of freeing the people who are enslaved and bring peace to the cities. This is also seen in her treatment of her dragons, most people advised her to keep her dragons locked up, but she didn't feel that was right and set them free. Daenerys is truly a breaker of chains.
+Daenerys Targaryen. Danny is my favorite character because she always tries to do what's good for the people she has power over. I found it fascinating to see her journey as a young girl, with essentially nothing, to transform from her brother's tool for power, to a strong, determined woman. Daenerys is a character that shows a lot of growth over the story. Her determination to do what's right can be seen through her conquest of slaver's bay. She conquers Astapor, Yunkai, and Meereen with the intention of freeing the people who are enslaved and bring peace to the cities. This is also seen in her treatment of her dragons, most people advised her to keep her dragons locked up, but she didn't feel that was right and set them free. Daenerys is truly a breaker of chains.
 
 ### Kieran Vanderslice
 
@@ -65,8 +65,10 @@ Frontend, page content and styling
 
 **Favorite Character**
 
-Khal Drogo. My favo
+Khal Drogo. My favorite character is Khal Drogo because of his ability to be both tough and compassionate. Drogo is a ruthless leader who will take down anyone who challenges his authority. At first, this violent nature seems to be the only thing that describes him, but as the show goes on we see him in a different light. His sweet love for his Khaleesi, Daenerys, paints a different picture of him. He is sweet and gentle around her, but is still violent, especially when it comes to protecting her. These two clashing personalities make a very interesting and unique character.
 
 ## About Our Group:
 
-<3
+A group has no name has a passion for Game of Thrones. While the show takes place in a fantasy land where dragons roam and magic is real, the morals of the story are extremely accessible. We see love for one's family, uncertainty about the future, the desire to be more than what society thinks of you, and breaking free from your oppressors. These things are what drew us to the show, like so many other people. We wanted to spread our love for the topic. <3  
+
+We have all been friends for the past couple of years and knew going into this class there were projects that required large groups. It seemed only natural that we all group up and work together.
