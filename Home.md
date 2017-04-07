@@ -29,7 +29,7 @@ Backend, API, UML Diagram
 
 **Favorite Character**
 
-Cersei Lannister. Cersei is my favorite character due to her ability to not let anyone get in her way. Cersei is fiercely loyal to the one's she loves, especially her children. She always fights for what she thinks is the right thing, though it isn't always the right thing. Though men have been ruling the kingdom of Westeros for all of history, Cersei not sits upon the iron throne as a symbol that women are strong and they have the power to lead.
+Cersei Lannister. Cersei is my favorite character due to her ability to not let anyone get in her way. Cersei is fiercely loyal to the one's she loves, especially her children. She always fights for what she thinks is the right thing, though it isn't always the right thing. Though men have been ruling the kingdom of Westeros for all of history, Cersei now sits upon the iron throne as a symbol that women are strong and they have the power to lead.
 
 ### Peyton Sarmiento
 
