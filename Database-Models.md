@@ -15,3 +15,4 @@ This file serves as a template for what each model should contain. For example, 
 
 Our models adhere to this UML diagram
 
+![](https://raw.githubusercontent.com/ayeryn/cs373-idb/master/uml_image.jpeg)
