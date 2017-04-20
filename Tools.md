@@ -42,3 +42,14 @@ yUML is an online tool that allows its users to create and share simple UML diag
 
 Methods to retrieve data from the Twitter API require a GET request. Twitter API attempts to conform to the design principles of Representational State Transfer (REST). Twitter APIs use the JSON data format for responses. To embedded the HBO show Game of Thrones twitter timeline we made use of Twitter for Websites. Twitter for Websites is a suite of widgets bringing Twitter content into your webpage content and buttons to encourage your Twitter audience to share your content and subscribe to your Twitter account updates. Specifically we used Embedded timelines. Embedded timelines are an easy way to embed multiple Tweets on your website in a compact, single-column view. Display the latest Tweets from a single Twitter account, multiple accounts, or tap into the worldwide conversation around a topic grouped in a search result.
 
+## Iteration Planning
+
+### PlanITPoker
+
+Planning poker is a consensus-based, gamified technique for estimating, and is mostly used to estimate effort or relative size of development goals in software development. PlanITPoker allows for user stories to be created and for each team member to vote for how long they expect a story to take using an online interface. After everyone has voted, the estimates are then discussed. By hiding the figures in this way, the group can avoid the cognitive bias of anchoring, where the first number spoken aloud sets a precedent for subsequent estimates.
+
+This way of iteration planning is most commonly used in agile software development, in particular in Scrum and Extreme Programming.
+
+### Github Issue tracker
+
+We used github's issue tracker ones user stories we defined and broken into smaller issues. We then added all of our issues to github and assigned them to specific team members. This allowed us to see how much progress the team was making to getting all the tasks needed done.
