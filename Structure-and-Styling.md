@@ -16,6 +16,15 @@ When deciding how to style this site we wanted to give it a similar feel to the 
 
 With the use of Bootstrap we were able to create an app that is functional and beautiful across multiple platforms, including mobile. The bootstrap framework includes HTML, CSS and Javascript, which allows for the building the frontend of this site to be responsive and dynamic. Bootstrap is also easy to use and customize to the needs of the site. Making use of one, or many of Bootstrap’s predefined templates allows for developers to build better looking sites with less effort. 
 
+After two iterations, we decided that our site's theme colors were too dark and hindering readability. We decided to do a complete overhaul of styling. We found new photos to uses as the background of our splash page and decided to model the styling of our site from those. We kept similar ideas from our original styling such as the site's theme getting darker the farther you go. Here are some pictures of our original styling to show the progression:
+
+![Old splash page](https://github.com/ayeryn/cs373-idb/blob/dev/Screen%20Shot%202017-04-11%20at%208.00.48%20PM.png)
+
+![Old model page](https://github.com/ayeryn/cs373-idb/blob/dev/Screen%20Shot%202017-04-11%20at%208.01.06%20PM.png)
+
+![Old about page](https://github.com/ayeryn/cs373-idb/blob/dev/Screen%20Shot%202017-04-11%20at%208.01.15%20PM.png)
+
+You can see how the site currently looks at www.youknownothing.fyi.
 
 ## User FLow
 
