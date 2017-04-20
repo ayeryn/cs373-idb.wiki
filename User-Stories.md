@@ -11,9 +11,9 @@ We used PlanITPoker to create the user stories for our project. These user stori
 
 5 hours
 
-**Minimum Estimate:** 5 hours 
+Minimum Estimate: 5 hours 
 
-**Maximum Estimate:** 5 hours
+Maximum Estimate: 5 hours
 
 ### Assumptions
 
@@ -33,9 +33,9 @@ This user story assumes the entire site is working and looks like we want it to 
 
 3 hours
 
-**Minimum Estimate:** 3 hours 
+Minimum Estimate: 3 hours 
 
-**Maximum Estimate:** 3 hours
+Maximum Estimate: 3 hours
 
 ### Assumptions
 
@@ -55,9 +55,9 @@ This user story assumes our database has been filled with all necessary data. It
 
 1 hour
 
-**Minimum Estimate:**  1/2 an hour
+Minimum Estimate:  1/2 an hour
 
-**Maximum Estimate:** 3 hours
+Maximum Estimate: 3 hours
 
 ### Assumptions
 
@@ -77,9 +77,9 @@ This user story assumes the about page has been created.
 
 13
 
-**Minimum Estimate:**  13
+Minimum Estimate:  13
 
-**Maximum Estimate:** 20
+Maximum Estimate: 20
 
 ### Assumptions
 
@@ -99,9 +99,9 @@ User can navigate to a specific episode from the episodes page.
 
 13
 
-**Minimum Estimate:**  13
+Minimum Estimate:  13
 
-**Maximum Estimate:** 13
+Maximum Estimate: 13
 
 ### Assumptions
 
@@ -121,9 +121,9 @@ This user story assumes the database has been created and filled with the necess
 
 13
 
-**Minimum Estimate:**  13
+Minimum Estimate:  13
 
-**Maximum Estimate:** 13
+Maximum Estimate: 13
 
 ### Assumptions
 
@@ -143,9 +143,9 @@ This user story assumes the database has been created and filled with the necess
 
 5
 
-**Minimum Estimate:**  3
+Minimum Estimate:  3
 
-**Maximum Estimate:** 8
+Maximum Estimate: 8
 
 ### Assumptions
 
@@ -165,9 +165,9 @@ This user story assumes neither the about page or navigation well has been creat
 
 13
 
-**Minimum Estimate:**  8
+Minimum Estimate:  8
 
-**Maximum Estimate:** 20
+Maximum Estimate: 20
 
 ### Assumptions
 
@@ -187,9 +187,9 @@ This user story assumes the database has not been filled with the houses data fr
 
 13
 
-**Minimum Estimate:**  8
+Minimum Estimate:  8
 
-**Maximum Estimate:** 20
+Maximum Estimate: 20
 
 ### Assumptions
 
@@ -209,9 +209,9 @@ This user story assumes the database has not been filled with the characters dat
 
 13
 
-**Minimum Estimate:**  8
+Minimum Estimate:  8
 
-**Maximum Estimate:** 20
+Maximum Estimate: 20
 
 ### Assumptions
 
@@ -231,9 +231,9 @@ This user story assumes the database has not been filled with the episodes data 
 
 5
 
-**Minimum Estimate:**  5
+Minimum Estimate:  5
 
-**Maximum Estimate:** 8
+Maximum Estimate: 8
 
 ### Assumptions
 
@@ -253,9 +253,9 @@ This user story assumes the database has been filled with the house data from th
 
 8
 
-**Minimum Estimate:**  5
+Minimum Estimate:  5
 
-**Maximum Estimate:** 8
+Maximum Estimate: 8
 
 ### Assumptions
 
@@ -275,9 +275,9 @@ This user story assumes the database has been filled with the character data fro
 
 8
 
-**Minimum Estimate:**  5
+Minimum Estimate:  5
 
-**Maximum Estimate:** 8
+Maximum Estimate: 8
 
 ### Assumptions
 
@@ -297,9 +297,9 @@ This user story assumes the database has been filled with the episode data from 
 
 13
 
-**Minimum Estimate:**  13
+Minimum Estimate:  13
 
-**Maximum Estimate:** 13
+Maximum Estimate: 13
 
 ### Assumptions
 
@@ -319,9 +319,9 @@ This user story assumes the database has been filled with the specific house dat
 
 13
 
-**Minimum Estimate:**  13
+Minimum Estimate:  13
 
-**Maximum Estimate:** 13
+Maximum Estimate: 13
 
 ### Assumptions
 
@@ -341,9 +341,9 @@ This user story assumes the database has been filled with the specific character
 
 13
 
-**Minimum Estimate:**  13
+Minimum Estimate:  13
 
-**Maximum Estimate:** 13
+Maximum Estimate: 13
 
 ### Assumptions
 
@@ -363,9 +363,9 @@ This user story assumes the database has been filled with the specific episode d
 
 20
 
-**Minimum Estimate:**  13
+Minimum Estimate:  13
 
-**Maximum Estimate:** 20
+Maximum Estimate: 20
 
 ### Assumptions
 
