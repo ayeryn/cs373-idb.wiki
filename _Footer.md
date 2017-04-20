@@ -1,1 +1,0 @@
-[You Know Nothing](www.youknownothing.fyi)
